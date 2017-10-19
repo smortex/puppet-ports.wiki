@@ -25,4 +25,4 @@ Work continues bringing-in Puppetserver 5 to the FreeBSD ports tree, and keeping
 ## Open Tasks
 
 * The pkgng package provider has some minor issues (it breaks things when no repos are configured, and is not working properly from the context of the MCollective package agent)
-* The databases/puppetdb[345] and sysutils/puppetserver[45] ports rely on Closure/Java and download compiled jar files instead of building them from source.
+* The databases/puppetdb[345] and sysutils/puppetserver[45] ports rely on Clojure/Java and download compiled jar files instead of building them from source.
