@@ -20,7 +20,7 @@ Since our last status report last year, the puppet@ team regularly updated the P
 
 The [switch to 64 bits inodes](https://svnweb.freebsd.org/base?view=revision&revision=318736) in FreeBSD 12 [broke the Puppet Server](https://github.com/jnr/jnr-posix/issues/126).  Work is ongoing to fix the broken dependencies.  A workaround has been committed in the jnr-posix project, and a more future-proof fix is currently work-in progress across [jffi](https://github.com/jnr/jffi/pull/66), [jnr-ffi](https://github.com/jnr/jnr-ffi/pull/189) and [jnr-posix](https://github.com/jnr/jnr-posix/pull/133).  In the meantime, users of FreeBSD 12 and 13 can install the Puppet Server in a FreeBSD 11 jail.
 
-FIXME: Add a note about USES=puppet6+
+FIXME: Add a note about DEFAULT_VERSIONS=puppet=6 and USES=puppet:6+
 
 ## Open Tasks
 
